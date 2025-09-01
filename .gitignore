@@ -1,0 +1,6 @@
+# Data
+/data
+# Junk Files
+.DS-Store
+.ipynb_checkpoints
+
